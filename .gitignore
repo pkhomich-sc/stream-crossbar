@@ -1,0 +1,20 @@
+# Simulation
+build/
+*.vcd
+*.vvp
+*.wlf
+work/
+transcript
+xcelium.d/
+xrun.log
+xrun.history
+
+# Quartus
+synth/db/
+synth/incremental_db/
+synth/output_files/
+*.qws
+*.bak
+
+# Editor
+.vscode/
